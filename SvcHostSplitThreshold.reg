@@ -1,0 +1,98 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control]
+; DWORD: SvcHostSplitThresholdInKB
+; Uncomment the value that matches your RAM
+
+; 4 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:00502080
+
+; 6 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:006f4000
+
+; 8 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:00900000
+
+; 10 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:00b00000
+
+; 12 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:00cf0000
+
+; 14 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:00ee0000
+
+; 16 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:010d0000
+
+; 18 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:012c0000
+
+; 20 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:014b0000
+
+; 22 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:016a0000
+
+; 24 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:01890000
+
+; 26 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:01a80000
+
+; 28 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:01c70000
+
+; 30 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:01e60000
+
+; 32 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02050000
+
+; 34 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02240000
+
+; 36 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02430000
+
+; 38 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02620000
+
+; 40 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02810000
+
+; 42 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02a00000
+
+; 44 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02bf0000
+
+; 46 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02de0000
+
+; 48 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:02fd0000
+
+; 50 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:031c0000
+
+; 52 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:033b0000
+
+; 54 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:035a0000
+
+; 56 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:03790000
+
+; 58 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:03980000
+
+; 60 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:03b70000
+
+; 62 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:03d60000
+
+; 64 GB RAM
+; "SvcHostSplitThresholdInKB"=dword:03f50000

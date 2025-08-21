@@ -1,0 +1,4 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Microsoft\DirectX\UserGpuPreferences]
+"C:\\Users\Administrator\AppData\Local\Discord\app-1.0.9147\Discord.exe"="GpuPreference=2;"
